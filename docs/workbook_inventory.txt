@@ -1,0 +1,191 @@
+
+======================================================================
+COUNCIL WASTE
+======================================================================
+
+Available worksheets:
+  - VLGAS release notes
+  - VLGAS v2025.03
+  - VLGAS v2025.02
+  - VLGAS v2025.01
+  - VLGAS v2024.02
+  - VLGAS v2024.01
+  - VLGAS v2023.01
+
+Selected worksheet: VLGAS v2025.03
+Rows: 1815
+Columns: 33
+
+Column names and data types:
+financial_year                                                 str
+council                                                        str
+Population                                                 float64
+premises_residential                                       float64
+premises_nonresidential                                    float64
+premises_with_garbage_service_residential                    int64
+premises_with_garbage_service_nonresidential               float64
+garbage_service_frequency                                      str
+garbage_collected_total_tonnes                             float64
+garbage_collected_total_tonnes_estimated                       str
+premises_with_kerbside_recycling_service_residential       float64
+premises_with_kerbside_recycling_service_nonresidential    float64
+kerbside_recycling_service_frequency                           str
+kerbside_recycling_total_collected_tonnes                  float64
+kerbside_recycling_total_recycled_tonnes                   float64
+kerbside_recycling_glass_all_recycled_tonnes               float64
+kerbside_recycling_metal_recycled_tonnes                   float64
+kerbside_recycling_paper_all_recycled_tonnes               float64
+kerbside_recycling_plastics_all_recycled_tonnes            float64
+kerbside_organics_premises_residential                     float64
+kerbside_organics_bin_frequency                                str
+kerbside_organics_fogo_included                             object
+kerbside_organics_collected_tonnes                         float64
+kerbside_organics_processed_tonnes                         float64
+dropoff_garbage_collected_tonnes                           float64
+dropoff_recycling_collected_tonnes                         float64
+premises_with_kerbside_glass_service_residential           float64
+premises_with_kerbside_glass_service_nonresidential        float64
+kerbside_glass_service_frequency                               str
+kerbside_glass_total_collected_tonnes                      float64
+premises_with_access_to_hardwaste_service_residential      float64
+hardwaste_collected_tonnes                                 float64
+hardwaste_disposed_tonnes                                  float64
+
+First five records:
+financial_year                   council  Population  premises_residential  premises_nonresidential  premises_with_garbage_service_residential  premises_with_garbage_service_nonresidential garbage_service_frequency  garbage_collected_total_tonnes garbage_collected_total_tonnes_estimated  premises_with_kerbside_recycling_service_residential  premises_with_kerbside_recycling_service_nonresidential kerbside_recycling_service_frequency  kerbside_recycling_total_collected_tonnes  kerbside_recycling_total_recycled_tonnes  kerbside_recycling_glass_all_recycled_tonnes  kerbside_recycling_metal_recycled_tonnes  kerbside_recycling_paper_all_recycled_tonnes  kerbside_recycling_plastics_all_recycled_tonnes  kerbside_organics_premises_residential kerbside_organics_bin_frequency kerbside_organics_fogo_included  kerbside_organics_collected_tonnes  kerbside_organics_processed_tonnes  dropoff_garbage_collected_tonnes  dropoff_recycling_collected_tonnes  premises_with_kerbside_glass_service_residential  premises_with_kerbside_glass_service_nonresidential kerbside_glass_service_frequency  kerbside_glass_total_collected_tonnes  premises_with_access_to_hardwaste_service_residential  hardwaste_collected_tonnes  hardwaste_disposed_tonnes
+     2001-2002      Alpine Shire Council     12788.0                4769.0                      0.0                                       4741                                           NaN                    Weekly                         2343.00                                       No                                                4741.0                                                      NaN                                  NaN                                      684.5                                     683.0                                         210.0                                      33.0                                         380.0                                             60.0                                     NaN                             NaN                             NaN                                 NaN                                 NaN                               NaN                                 NaN                                               NaN                                                  NaN                              NaN                                    NaN                                                    NaN                         NaN                        NaN
+     2001-2002 Ararat Rural City Council     11521.0                5134.0                    385.0                                       3820                                         350.0                    Weekly                         3434.24                                       No                                                3096.0                                                      NaN                          Fortnightly                                      615.2                                     587.0                                         403.2                                      43.2                                          48.8                                            120.0                                     NaN                             NaN                             NaN                                 NaN                                 NaN                               NaN                                 NaN                                               NaN                                                  NaN                              NaN                                    NaN                                                    NaN                         NaN                        NaN
+     2001-2002     Ballarat City Council     83000.0               32370.0                      0.0                                      32370                                           NaN                    Weekly                        16000.00                                       No                                               32367.0                                                      NaN                                  NaN                                     6100.0                                    4840.0                                        1223.0                                     279.0                                        2859.0                                            479.0                                  1600.0                             NaN                             NaN                              1497.0                              1497.0                               NaN                                 NaN                                               NaN                                                  NaN                              NaN                                    NaN                                                    NaN                         NaN                        NaN
+     2001-2002      Banyule City Council    114222.0               44786.0                   4888.0                                      44786                                           NaN                    Weekly                        19134.00                                       No                                               44786.0                                                      NaN                                  NaN                                    10872.0                                   10231.0                                        3284.0                                     495.0                                        5841.0                                            611.0                                 44786.0                     Fortnightly                              No                              6517.0                              6517.0                               NaN                                 NaN                                               NaN                                                  NaN                              NaN                                    NaN                                                    NaN                       861.0                     753.00
+     2001-2002  Bass Coast Shire Council     23175.0               19000.0                   1697.0                                      17600                                         750.0                    Weekly                         5087.00                                       No                                               17375.0                                                    975.0                          Fortnightly                                     2490.0                                    2490.0                                         483.0                                     120.0                                        1215.0                                            114.0                                     NaN                             NaN                             NaN                                 NaN                                 NaN                               NaN                                 NaN                                               NaN                                                  NaN                              NaN                                    NaN                                                17600.0                       310.2                     164.28
+
+Exact duplicate rows:
+0
+
+Duplicate candidate keys:
+0
+
+Missing-value summary:
+                                                         missing_count  missing_percent
+kerbside_glass_service_frequency                                  1773            97.69
+premises_with_kerbside_glass_service_nonresidential               1770            97.52
+premises_with_kerbside_glass_service_residential                  1769            97.47
+kerbside_glass_total_collected_tonnes                             1758            96.86
+dropoff_garbage_collected_tonnes                                  1340            73.83
+kerbside_organics_fogo_included                                   1070            58.95
+dropoff_recycling_collected_tonnes                                1011            55.70
+premises_with_access_to_hardwaste_service_residential              981            54.05
+hardwaste_disposed_tonnes                                          955            52.62
+hardwaste_collected_tonnes                                         902            49.70
+kerbside_organics_bin_frequency                                    747            41.16
+kerbside_organics_processed_tonnes                                 747            41.16
+kerbside_organics_collected_tonnes                                 746            41.10
+kerbside_organics_premises_residential                             743            40.94
+kerbside_recycling_metal_recycled_tonnes                           650            35.81
+kerbside_recycling_plastics_all_recycled_tonnes                    647            35.65
+garbage_collected_total_tonnes_estimated                           635            34.99
+kerbside_recycling_glass_all_recycled_tonnes                       632            34.82
+kerbside_recycling_paper_all_recycled_tonnes                       566            31.18
+premises_with_kerbside_recycling_service_nonresidential            440            24.24
+premises_with_garbage_service_nonresidential                       335            18.46
+kerbside_recycling_service_frequency                               189            10.41
+premises_nonresidential                                            113             6.23
+kerbside_recycling_total_recycled_tonnes                            17             0.94
+premises_with_kerbside_recycling_service_residential                14             0.77
+kerbside_recycling_total_collected_tonnes                           12             0.66
+garbage_service_frequency                                            5             0.28
+Population                                                           2             0.11
+premises_residential                                                 1             0.06
+financial_year                                                       0             0.00
+premises_with_garbage_service_residential                            0             0.00
+garbage_collected_total_tonnes                                       0             0.00
+council                                                              0             0.00
+
+Records by financial year:
+financial_year
+2001-2002    77
+2002-2003    79
+2003-2004    79
+2004-2005    79
+2005-2006    79
+2006-2007    79
+2007-2008    79
+2008-2009    79
+2009-2010    79
+2010-2011    79
+2011-2012    79
+2012-2013    79
+2013-2014    79
+2014-2015    79
+2015-2016    79
+2016-2017    79
+2017-2018    79
+2018-2019    79
+2019-2020    79
+2020-2021    79
+2021-2022    79
+2022-2023    79
+2023-2024    79
+
+======================================================================
+STATEWIDE WASTE
+======================================================================
+
+Available worksheets:
+  - VWP&PM release notes
+  - VWP&PM release notes v2025.02
+  - VWP&PM release notes v2025.01
+  - VWP&PM release notes v2024.01
+
+Selected worksheet: VWP&PM release notes v2025.02
+Rows: 891
+Columns: 9
+
+Column names and data types:
+Financial Year                                       str
+Material Type                                        str
+Material Name                                        str
+Source Sector                                        str
+Disposal                                         float64
+International Export                             float64
+Interstate Export                                float64
+Processed locally (including Waste to Energy)    float64
+Total Generation                                 float64
+
+First five records:
+Financial Year                Material Type Material Name Source Sector     Disposal  International Export  Interstate Export  Processed locally (including Waste to Energy)  Total Generation
+     2015-2016 Aggregate, masonry and soils       Asphalt           CND   952.985331                   0.0                0.0                                       618151.0     619103.985331
+     2015-2016 Aggregate, masonry and soils       Asphalt           CNI  2965.628156                   0.0                0.0                                            0.0       2965.628156
+     2015-2016 Aggregate, masonry and soils       Asphalt           MSW   739.857607                   0.0                0.0                                         8436.0       9175.857607
+     2015-2016 Aggregate, masonry and soils        Bricks           CND 26941.761628                   0.0                0.0                                       424778.0     451719.761628
+     2015-2016 Aggregate, masonry and soils        Bricks           CNI 25397.173311                   0.0                0.0                                            0.0      25397.173311
+
+Exact duplicate rows:
+0
+
+Duplicate candidate keys:
+0
+
+Missing-value summary:
+                                               missing_count  missing_percent
+Financial Year                                             0              0.0
+Material Type                                              0              0.0
+Material Name                                              0              0.0
+Source Sector                                              0              0.0
+Disposal                                                   0              0.0
+International Export                                       0              0.0
+Interstate Export                                          0              0.0
+Processed locally (including Waste to Energy)              0              0.0
+Total Generation                                           0              0.0
+
+Records by financial year:
+Financial Year
+2015-2016    99
+2016-2017    99
+2017-2018    99
+2018-2019    99
+2019-2020    99
+2020-2021    99
+2021-2022    99
+2022-2023    99
+2023-2024    99
